@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "project": "My App",
+  "revision": "commit-abc123",
+  "cards": [
+    {
+      "id": "UI-001",
+      "category": "UI",
+      "title": "確認画面の文言",
+      "description": "保存ボタンを確定ボタンに変更しました。",
+      "question": "この文言で操作の意味が伝わりますか？",
+      "evidence": "自動テストの結果や変更理由をここに記載。"
+    }
+  ]
+}
